@@ -32,6 +32,8 @@
   <img src="https://streak-stats.demolab.com?user=mingchikuo&background=000000&border=00FF41&stroke=00FF41&ring=00FF41&fire=00FF41&currStreakNum=7DFF9E&sideNums=7DFF9E&currStreakLabel=00FF41&sideLabels=00FF41&dates=3D9950" alt="GitHub streak" />
 </div>
 
+![MATRIX RAIN](assets/matrix-rain.svg)
+
 ## `> ./projects.sh`
 
 | ▸ PROJECT | ▸ DESCRIPTION | ▸ ACCESS |
