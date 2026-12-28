@@ -18,11 +18,7 @@ I turn ideas into systems that actually run every day: custom TradingView indica
 
 ## `> ./experience.sh`
 
-| ▸ COMPANY | ▸ ROLE |
-| --- | --- |
-| **TSMC** | Software Engineer / PM — *current* |
-| **Acer Medical** | Software Engineer |
-| **Acer Value Lab** | Software Engineer |
+![Experience](assets/experience.svg)
 
 ## `> ./stack.sh`
 
