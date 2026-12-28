@@ -1,5 +1,7 @@
 ![MATRIX BANNER](assets/matrix-banner.svg)
 
+[![WEBSITE](https://img.shields.io/badge/WEBSITE-MINGCHIKUO.GITHUB.IO-000000?style=for-the-badge&logo=githubpages&logoColor=00FF41)](https://mingchikuo.github.io)
+
 ```text
 ╔══════════════════════════════════════════════════════════════╗
 ║  > INITIALIZING PROFILE ...                                  ║
