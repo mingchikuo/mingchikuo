@@ -45,7 +45,7 @@ I turn ideas into systems that actually run every day: custom TradingView indica
 
 | ▸ PROJECT | ▸ DESCRIPTION | ▸ ACCESS |
 |---|---|---|
-| **PuddingDog Trading System** | Custom trading system: BTC / equity scoring indicators (Pine Script), Python engines, OKX grid bots and research notes — running in production daily | 🔒 PRIVATE |
+| **NTT Trading** | Custom trading system: BTC / equity scoring indicators (Pine Script), Python engines, OKX grid bots and research notes — running in production daily | 🔒 PRIVATE |
 | [multi-domain-image-standardization](https://github.com/mingchikuo/multi-domain-image-standardization) | Image standardization across machines and domains: dynamic white balance, brightness normalization, contrast adjustment | PUBLIC |
 | [Kaggle-Top5-Diabetic-Retinopathy-Detection](https://github.com/mingchikuo/Kaggle-Top5-Diabetic-Retinopathy-Detection) | Diabetic retinopathy detection — Kaggle Top 5 | PUBLIC |
 | [tensorflow-lion-optimizer-with-warmup](https://github.com/mingchikuo/tensorflow-lion-optimizer-with-warmup) | Lion optimizer (Google Research) with a custom batch warm-up implementation | PUBLIC |
