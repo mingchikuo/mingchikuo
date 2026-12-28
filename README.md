@@ -11,7 +11,7 @@
 
 ## `> ./about.sh`
 
-工程師。專長是把想法做成每天真的在運行的系統：自研 TradingView 交易指標與 Python 評分引擎、自動化排程、生活儀表板。不是 demo，是 production。
+Software engineer. I turn ideas into systems that actually run every day: custom TradingView indicators and Python scoring engines, automation pipelines, and personal dashboards. Not demos — production.
 
 ## `> ./stack.sh`
 
@@ -38,11 +38,11 @@
 
 | ▸ PROJECT | ▸ DESCRIPTION | ▸ ACCESS |
 |---|---|---|
-| **PuddingDog Trading System** | 自研交易系統：BTC／股票評分指標（Pine）、Python 引擎、OKX 網格、研究彙總，每日實際運行 | 🔒 PRIVATE |
-| [multi-domain-image-standardization](https://github.com/mingchikuo/multi-domain-image-standardization) | 跨機器／跨域影像標準化：動態白平衡、亮度正規化、對比調整 | PUBLIC |
-| [Kaggle-Top5-Diabetic-Retinopathy-Detection](https://github.com/mingchikuo/Kaggle-Top5-Diabetic-Retinopathy-Detection) | 糖尿病視網膜病變偵測，Kaggle Top 5 | PUBLIC |
-| [tensorflow-lion-optimizer-with-warmup](https://github.com/mingchikuo/tensorflow-lion-optimizer-with-warmup) | Lion optimizer（Google Research）＋ batch warm-up 實作 | PUBLIC |
-| [overexposed-detection-algorithm](https://github.com/mingchikuo/overexposed-detection-algorithm) | 醫學影像過曝偵測演算法 | PUBLIC |
+| **PuddingDog Trading System** | Custom trading system: BTC / equity scoring indicators (Pine Script), Python engines, OKX grid bots and research notes — running in production daily | 🔒 PRIVATE |
+| [multi-domain-image-standardization](https://github.com/mingchikuo/multi-domain-image-standardization) | Image standardization across machines and domains: dynamic white balance, brightness normalization, contrast adjustment | PUBLIC |
+| [Kaggle-Top5-Diabetic-Retinopathy-Detection](https://github.com/mingchikuo/Kaggle-Top5-Diabetic-Retinopathy-Detection) | Diabetic retinopathy detection — Kaggle Top 5 | PUBLIC |
+| [tensorflow-lion-optimizer-with-warmup](https://github.com/mingchikuo/tensorflow-lion-optimizer-with-warmup) | Lion optimizer (Google Research) with a custom batch warm-up implementation | PUBLIC |
+| [overexposed-detection-algorithm](https://github.com/mingchikuo/overexposed-detection-algorithm) | Medical image overexposure detection algorithm | PUBLIC |
 
 ```text
 > END OF TRANSMISSION_
