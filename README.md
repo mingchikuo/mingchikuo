@@ -22,11 +22,10 @@ I turn ideas into systems that actually run every day: TradingView indicators, P
 
 ## `> ./stack.sh`
 
-![Python](https://img.shields.io/badge/PYTHON-000000?style=for-the-badge&logo=python&logoColor=00FF41)
-![TensorFlow](https://img.shields.io/badge/TENSORFLOW-000000?style=for-the-badge&logo=tensorflow&logoColor=00FF41)
-![Pine Script](https://img.shields.io/badge/PINE_SCRIPT-000000?style=for-the-badge&logo=tradingview&logoColor=00FF41)
-![TradingView](https://img.shields.io/badge/TRADINGVIEW-000000?style=for-the-badge&logo=tradingview&logoColor=00FF41)
-![Git](https://img.shields.io/badge/GIT-000000?style=for-the-badge&logo=git&logoColor=00FF41)
+![Software Development](https://img.shields.io/badge/SOFTWARE_DEVELOPMENT-000000?style=for-the-badge&logoColor=00FF41)
+![Project Management](https://img.shields.io/badge/PROJECT_MANAGEMENT-000000?style=for-the-badge&logoColor=00FF41)
+![Trading](https://img.shields.io/badge/TRADING-000000?style=for-the-badge&logoColor=00FF41)
+![AI](https://img.shields.io/badge/AI-000000?style=for-the-badge&logoColor=00FF41)
 
 ## `> ./stats.sh`
 
