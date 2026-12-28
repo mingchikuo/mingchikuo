@@ -2,16 +2,19 @@
 
 ```text
 ╔══════════════════════════════════════════════════════════════╗
-║  > INITIALIZING PROFILE ...                                  ║
-║  > USER: MINGCHIKUO  //  LOCATION: TAIPEI, TAIWAN            ║
-║  > MODE: BUILD IT. RUN IT. EVERY DAY.                     ║
-║  > STATUS: ████████████████████ ONLINE                       ║
+║  > INITIALIZING PROFILE ...                                 ║
+║  > USER: MINGCHIKUO  //  LOCATION: TAIPEI, TAIWAN           ║
+║  > ROLE: SOFTWARE ENGINEER / PM @ TSMC                      ║
+║  > MODE: BUILD IT. RUN IT. EVERY DAY.                       ║
+║  > STATUS: ████████████████████ ONLINE                      ║
 ╚══════════════════════════════════════════════════════════════╝
 ```
 
 ## `> ./about.sh`
 
-Software engineer. I turn ideas into systems that actually run every day: custom TradingView indicators and Python scoring engines, automation pipelines, and personal dashboards. Not demos — production.
+Software Engineer / PM at **TSMC** (Taiwan Semiconductor Manufacturing Company). M.S. in Computer Science, National Taiwan University — specialization in Computer Vision and AI. Previously at Acer / Acer Medical, building medical-imaging AI products.
+
+I turn ideas into systems that actually run every day: custom TradingView indicators and Python scoring engines, automation pipelines, and personal dashboards. Not demos — production.
 
 ## `> ./stack.sh`
 
