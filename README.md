@@ -2,23 +2,20 @@
 
 ```text
 ╔══════════════════════════════════════════════════════════════╗
-║  > INITIALIZING PROFILE ...                                 ║
-║  > USER: MINGCHIKUO  //  LOCATION: TAIPEI, TAIWAN           ║
-║  > ROLE: SOFTWARE ENGINEER / PM @ TSMC                      ║
-║  > MODE: BUILD IT. RUN IT. EVERY DAY.                       ║
-║  > STATUS: ████████████████████ ONLINE                      ║
+║  > INITIALIZING PROFILE ...                                  ║
+║  > USER: MINGCHIKUO  //  LOCATION: TAIPEI, TAIWAN            ║
+║  > ROLE: SOFTWARE ENGINEER / PM @ TSMC                       ║
+║  > DEGREE: M.S., NTU - ENGINEERING SCIENCE (CS GROUP)        ║
+║  > FOCUS: COMPUTER VISION / AI                               ║
+║  > BUILD: TV INDICATORS / PYTHON ENGINES / AUTOMATION        ║
+║  > MODE: BUILD IT. RUN IT. EVERY DAY.                        ║
+║  > STATUS: ████████████████████ ONLINE                       ║
 ╚══════════════════════════════════════════════════════════════╝
 ```
 
 ## `> ./experience.sh`
 
 ![Experience](assets/experience.svg)
-
-## `> ./about.sh`
-
-Software Engineer / PM at **TSMC**. M.S., National Taiwan University — Engineering Science (CS Group), Computer Vision / AI.
-
-I turn ideas into systems that actually run every day: TradingView indicators, Python scoring engines, automation pipelines and dashboards. Not demos — production.
 
 ## `> ./stack.sh`
 
