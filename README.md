@@ -7,7 +7,8 @@
 ║  > INITIALIZING PROFILE ...                                  ║
 ║  > USER: MINGCHIKUO  //  LOCATION: TAIPEI, TAIWAN            ║
 ║  > ROLE: SOFTWARE ENGINEER / PM @ TSMC                       ║
-║  > DEGREE: M.S., NTU - ENGINEERING SCIENCE (CS GROUP)        ║
+║  > DEGREE: M.S., NATIONAL TAIWAN UNIVERSITY                  ║
+║  > （國立臺灣大學） - ENGINEERING SCIENCE (CS GROUP)         ║
 ║  > FOCUS: COMPUTER VISION / AI                               ║
 ║  > BUILD: TV INDICATORS / PYTHON ENGINES / AUTOMATION        ║
 ║  > MODE: BUILD IT. RUN IT. EVERY DAY.                        ║
