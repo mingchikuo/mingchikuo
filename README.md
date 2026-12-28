@@ -4,14 +4,14 @@
 ╔══════════════════════════════════════════════════════════════╗
 ║  > INITIALIZING PROFILE ...                                  ║
 ║  > USER: MINGCHIKUO  //  LOCATION: TAIPEI, TAIWAN            ║
-║  > MODE: BUILD WITH AI, RUN IN REAL LIFE                     ║
+║  > MODE: BUILD IT. RUN IT. EVERY DAY.                     ║
 ║  > STATUS: ████████████████████ ONLINE                       ║
 ╚══════════════════════════════════════════════════════════════╝
 ```
 
 ## `> ./about.sh`
 
-工程師。把 AI 變成每天真的在運行的系統：自研 TradingView 交易指標與 Python 評分引擎、自動化排程、生活儀表板。不是 demo，是 production。
+工程師。專長是把想法做成每天真的在運行的系統：自研 TradingView 交易指標與 Python 評分引擎、自動化排程、生活儀表板。不是 demo，是 production。
 
 ## `> ./stack.sh`
 
