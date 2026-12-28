@@ -16,9 +16,9 @@
 
 ## `> ./about.sh`
 
-Software Engineer / PM at **TSMC** (Taiwan Semiconductor Manufacturing Company). M.S. from National Taiwan University — Graduate Institute of Engineering Science, Computer Science Group; specialization in Computer Vision and AI. Previously a software engineer at Acer Medical and Acer Value Lab, building medical-imaging AI products.
+Software Engineer / PM at **TSMC**. M.S., National Taiwan University — Engineering Science (CS Group), Computer Vision / AI.
 
-I turn ideas into systems that actually run every day: custom TradingView indicators and Python scoring engines, automation pipelines, and personal dashboards. Not demos — production.
+I turn ideas into systems that actually run every day: TradingView indicators, Python scoring engines, automation pipelines and dashboards. Not demos — production.
 
 ## `> ./stack.sh`
 
