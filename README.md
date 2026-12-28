@@ -22,10 +22,7 @@ I turn ideas into systems that actually run every day: TradingView indicators, P
 
 ## `> ./stack.sh`
 
-![Software Development](https://img.shields.io/badge/SOFTWARE_DEVELOPMENT-000000?style=for-the-badge&logoColor=00FF41)
-![Project Management](https://img.shields.io/badge/PROJECT_MANAGEMENT-000000?style=for-the-badge&logoColor=00FF41)
-![Trading](https://img.shields.io/badge/TRADING-000000?style=for-the-badge&logoColor=00FF41)
-![AI](https://img.shields.io/badge/AI-000000?style=for-the-badge&logoColor=00FF41)
+![Stack](assets/stack.svg)
 
 ## `> ./stats.sh`
 
