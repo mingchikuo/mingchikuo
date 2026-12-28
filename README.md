@@ -24,8 +24,8 @@
 ## `> ./stats.sh`
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=mingchikuo&show_icons=true&bg_color=000000&border_color=00FF41&title_color=00FF41&icon_color=00FF41&text_color=7DFF9E&ring_color=00FF41" alt="GitHub stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mingchikuo&layout=compact&bg_color=000000&border_color=00FF41&title_color=00FF41&text_color=7DFF9E" alt="Top languages" />
+  <img src="assets/github-stats.svg" alt="GitHub stats" />
+  <img src="assets/top-langs.svg" alt="Top languages" />
 </div>
 
 <div align="center">
