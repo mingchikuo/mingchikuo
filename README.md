@@ -2,20 +2,6 @@
 
 [![WEBSITE](https://img.shields.io/badge/WEBSITE-MINGCHIKUO.GITHUB.IO-000000?style=for-the-badge&logo=githubpages&logoColor=00FF41)](https://mingchikuo.github.io)
 
-```text
-╔══════════════════════════════════════════════════════════════╗
-║  > INITIALIZING PROFILE ...                                  ║
-║  > USER: MING-CHI, KUO (Mitchell) // LOCATION: TAIPEI, TAIWAN║
-║  > ROLE: SOFTWARE ENGINEER / PM @ TSMC                       ║
-║  > DEGREE: M.S., NATIONAL TAIWAN UNIVERSITY                  ║
-║  > （國立臺灣大學） - ENGINEERING SCIENCE (CS GROUP)         ║
-║  > FOCUS: COMPUTER VISION / AI                               ║
-║  > BUILD: TV INDICATORS / PYTHON ENGINES / AUTOMATION        ║
-║  > MODE: BUILD IT. RUN IT. EVERY DAY.                        ║
-║  > STATUS: ████████████████████ ONLINE                       ║
-╚══════════════════════════════════════════════════════════════╝
-```
-
 ## `> ./experience.sh`
 
 ![Experience](assets/experience.svg)
