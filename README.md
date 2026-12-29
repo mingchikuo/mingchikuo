@@ -5,7 +5,7 @@
 ```text
 ╔══════════════════════════════════════════════════════════════╗
 ║  > INITIALIZING PROFILE ...                                  ║
-║  > USER: MINGCHIKUO  //  LOCATION: TAIPEI, TAIWAN            ║
+║  > USER: MING-CHI, KUO (Mitchell) // LOCATION: TAIPEI, TAIWAN║
 ║  > ROLE: SOFTWARE ENGINEER / PM @ TSMC                       ║
 ║  > DEGREE: M.S., NATIONAL TAIWAN UNIVERSITY                  ║
 ║  > （國立臺灣大學） - ENGINEERING SCIENCE (CS GROUP)         ║
